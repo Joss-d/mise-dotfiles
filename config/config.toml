@@ -50,3 +50,4 @@ fish = true
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
 "~/.config/nvim" = { mode = "track" }
+"~/.gitconfig" = { source = "templates/gitconfig.tera", mode = "template" }

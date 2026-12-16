@@ -33,14 +33,6 @@ run = [
   "mise exec chezmoi@latest -- chezmoi apply -v",
 ]
 
-[tasks.fish]
-description = "Switch to fish"
-run = ["sudo apt install fish", "chsh -s $(command -v fish)"]
-
-[tasks.zsh]
-description = "Switch to zsh"
-run = ["sudo apt install zsh", "chsh -s $(command -v zsh)"]
-
 [bootstrap.packages]
 fish = "latest"
 

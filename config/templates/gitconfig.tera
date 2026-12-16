@@ -1,0 +1,14 @@
+[tag]
+    gpgsign = true
+[commit]
+    gpgsign = true
+[fetch]
+    prune = true
+[gpg]
+    format = ssh
+[user]
+    name = {{ vars.git_user }}
+    email = {{ vars.git_mail }}
+{%- if vars.git_sign_key %}
+    signingkey = ~/.ssh/{{ vars.git_ssh_sign_key }}
+{%- endif %}

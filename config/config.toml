@@ -44,8 +44,11 @@ run = ["sudo apt install zsh", "chsh -s $(command -v zsh)"]
 [bootstrap.packages]
 fish = "latest"
 
+[bootstrap.user]
+login_shell = "fish"
+
 [bootstrap.mise_shell_activate]
-fish = true
+fish = "auto"
 
 [dotfiles]
 "~/.config/mise" = { mode = "track" }
